@@ -1,0 +1,145 @@
+{
+  "users": [
+    {
+      "username": "newuser",
+      "password": "new",
+      "email": "new@g.com",
+      "role": "user",
+      "id": "Txa7ghTzwnk"
+    },
+    {
+      "username": "admin",
+      "password": "admin@123",
+      "email": "admin@gmail.com",
+      "role": "admin",
+      "id": "AXH594zjsV0"
+    },
+    {
+      "username": "user",
+      "password": "user@123",
+      "email": "user@gmail.com",
+      "id": "9bYEDdJ_nio"
+    },
+    {
+      "id": "BmeEmh-xzdk",
+      "username": "user3",
+      "email": "user3@gmail.com",
+      "password": "user@123",
+      "confirmPassword": "user@123",
+      "role": "user"
+    }
+  ],
+  "course": [
+    {
+      "id": "101",
+      "c_name": "python full stack developer",
+      "c_duration": "3 months",
+      "c_author": "Tejas Sir",
+      "c_fee": 20000,
+      "c_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1280px-Python-logo-notext.svg.png",
+      "rating": 4.1
+    },
+    {
+      "id": "103",
+      "c_name": "java full stack",
+      "c_duration": "3 months",
+      "c_author": "Pawan Sir",
+      "c_fee": 30000,
+      "c_img": "https://1000logos.net/wp-content/uploads/2020/09/Java-Logo.png",
+      "rating": 4.1
+    },
+    {
+      "id": "bOFT2Ugw4s8",
+      "c_name": "React",
+      "c_img": "https://miro.medium.com/1*VLiW4zOLz6lZX9_TUzg0eQ.png",
+      "c_duration": "3 months",
+      "c_fee": "20000",
+      "c_author": "Akshay Sir"
+    }
+  ],
+  "cart": [
+    {
+      "id": "mjbFxXzPMEc",
+      "userId": "BmeEmh-xzdk",
+      "courseId": "103",
+      "course": {
+        "id": "103",
+        "c_name": "java full stack",
+        "c_duration": "3 months",
+        "c_author": "Pawan Sir",
+        "c_fee": 30000,
+        "c_img": "https://1000logos.net/wp-content/uploads/2020/09/Java-Logo.png",
+        "rating": 4.1
+      }
+    },
+    {
+      "id": "1mp9__gFf-w",
+      "userId": "BmeEmh-xzdk",
+      "courseId": "103",
+      "course": {
+        "id": "103",
+        "c_name": "java full stack",
+        "c_duration": "3 months",
+        "c_author": "Pawan Sir",
+        "c_fee": 30000,
+        "c_img": "https://1000logos.net/wp-content/uploads/2020/09/Java-Logo.png",
+        "rating": 4.1
+      }
+    },
+    {
+      "id": "96R0RHxS8JY",
+      "userId": "BmeEmh-xzdk",
+      "courseId": "103",
+      "course": {
+        "id": "103",
+        "c_name": "java full stack",
+        "c_duration": "3 months",
+        "c_author": "Pawan Sir",
+        "c_fee": 30000,
+        "c_img": "https://1000logos.net/wp-content/uploads/2020/09/Java-Logo.png",
+        "rating": 4.1
+      }
+    },
+    {
+      "id": "nQqVxX3PraY",
+      "userId": "BmeEmh-xzdk",
+      "courseId": "bOFT2Ugw4s8",
+      "course": {
+        "id": "bOFT2Ugw4s8",
+        "c_name": "React",
+        "c_img": "https://miro.medium.com/1*VLiW4zOLz6lZX9_TUzg0eQ.png",
+        "c_duration": "3 months",
+        "c_fee": "20000",
+        "c_author": "Akshay Sir"
+      }
+    },
+    {
+      "id": "7xAUiNhvoeg",
+      "userId": "Txa7ghTzwnk",
+      "courseId": "bOFT2Ugw4s8",
+      "course": {
+        "id": "bOFT2Ugw4s8",
+        "c_name": "React",
+        "c_img": "https://miro.medium.com/1*VLiW4zOLz6lZX9_TUzg0eQ.png",
+        "c_duration": "3 months",
+        "c_fee": "20000",
+        "c_author": "Akshay Sir"
+      }
+    },
+    {
+      "id": "2DvAJTni614",
+      "userId": "Txa7ghTzwnk",
+      "courseId": "103",
+      "course": {
+        "id": "103",
+        "c_name": "java full stack",
+        "c_duration": "3 months",
+        "c_author": "Pawan Sir",
+        "c_fee": 30000,
+        "c_img": "https://1000logos.net/wp-content/uploads/2020/09/Java-Logo.png",
+        "rating": 4.1
+      }
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
